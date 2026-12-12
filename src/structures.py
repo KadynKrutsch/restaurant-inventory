@@ -1,5 +1,5 @@
 from collections import deque
-from src.item import InventoryItem
+from item import InventoryItem
 # Deque for queueing 
 
 class OrderQueue:
