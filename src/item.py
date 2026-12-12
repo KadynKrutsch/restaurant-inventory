@@ -6,8 +6,10 @@ class InventoryItem:
 
     def __init__(self, name: str, quantity: int, category: str, expiration_date: date):
         # Constructor
-        if quantity < 0:
-            raise ValueError("Quantity cannot be negative.")
+        if not name or not name.strip():
+            raise ValueError("Name cannot be emtpy.")
+        if quantity <= 0:
+            raise ValueError("Quantity cannot be zero or negative.")
         self.name = name
         self.quantity = quantity
         self.category = category
